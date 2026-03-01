@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/project/Smart-To-Do/style.css">
+    <title>Smart To-Do App</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Smart To-Do App</h1>
+        <div class="input-section">
+            <p id="taskCounter">0 task left</p>
+            <div class="filter">
+                <button onclick="setFilter('all')">All</button>
+                <button  class="activeBtn" onclick="setFilter('active')">Active</button>
+                <button class="completedBtn" onclick="setFilter('completed')">Completed</button>
+            </div>
+            <input type="text" id="taskInput" placeholder="Enter the task...">
+            <button id="addBtn">Add</button>
+        </div>
+        <ul id="taskList"></ul>
+
+    </div>
+    <script src="/project/Smart-To-Do/script.js"></script>
+</body>
+</html>
